@@ -1,0 +1,24 @@
+{
+  "expo": {
+    "name": "AI Cooking Assistant",
+    "slug": "cooking-assistant",
+    "version": "1.0.0",
+    "newArchEnabled": true,
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "resizeMode": "contain",
+      "backgroundColor": "#FF6B6B"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.yourcompany.cookingassistant"
+    },
+    "android": {
+      "package": "com.yourcompany.cookingassistant"
+    }
+  }
+}
